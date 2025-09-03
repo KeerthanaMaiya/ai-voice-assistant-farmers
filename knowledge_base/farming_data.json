@@ -1,0 +1,9 @@
+{
+    "weather": "Current weather information: Sunny, 28°C. Good day for farming activities.",
+    "pests": "Common pests: Aphids, caterpillars. Use neem oil spray for organic control.",
+    "crops": "Recommended crops for this season: Rice, maize, and vegetables.",
+    "prices": "Current market prices: Rice - ₹25/kg, Tomatoes - ₹30/kg.",
+    "soil": "Soil testing recommended. Generally, well-drained loamy soil is best for most crops.",
+    "irrigation": "Water requirements: 2-3 cm per week for most crops. Drip irrigation recommended.",
+    "unknown": "I'm not sure about that. Please ask about weather, crops, pests, prices, soil, or irrigation."
+}
